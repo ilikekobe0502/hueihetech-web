@@ -105,3 +105,17 @@ footer.site .fcols h4{color:#e2e8f0;font-size:14px;margin-bottom:8px}
 footer.site .fcols p{margin:0 0 6px}
 footer.site .flangs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid #1e293b}
 @media (max-width:760px){footer.site .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}footer.site .fcols>div:first-child{grid-column:1/-1}}
+
+/* ── 舊式頁首（公司首頁、/services/、/legal/、/seven-minutes/）：手機改用漢堡選單（tools/legacy_menu.py 補的標記） ── */
+.logo{white-space:nowrap;flex-shrink:0}
+details.menu.old{display:none}
+@media (max-width:760px){
+  nav.old{display:none}
+  details.menu.old{display:block}
+}
+/* 法務頁表格：窄螢幕橫向捲動，第一欄不會被擠成一字一行 */
+.legal-body .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.legal-body .tablewrap table{min-width:560px}
+.legal-body .tablewrap th:first-child,.legal-body .tablewrap td:first-child{min-width:6.5em}
+/* 指南文章的比較表：第一欄留最小寬度（韓文會逐字斷行） */
+.guide table th:first-child,.guide table td:first-child{min-width:6em}

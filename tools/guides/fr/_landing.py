@@ -21,7 +21,7 @@ LANDING = {
     'shots': [
         ('voice', "Écran Notes vocales : touchez pour enregistrer et l'IA classe la note dans la fiche client"),
         ('home', "Écran d'accueil avec l'objectif de ventes du mois et les prochains rappels"),
-        ('match', "Résultats Trouver les acheteurs : clients associés à un collier d'émeraude, avec les raisons"),
+        ('stats', "Écran Stats : chiffre d'affaires du mois, nombre de ventes et meilleures ventes"),
         ('clients', 'Fiche client avec budget, dates clés, préférences et rappels'),
     ],
 }
